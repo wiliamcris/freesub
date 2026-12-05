@@ -19,6 +19,13 @@ proxies:
     headers:
       Host: 5.23.53.44
 - name: 🇷🇺 俄罗斯 (Russia) 02 - Wcliam
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 03 - Wcliam
   type: vless
   server: 5.23.53.44
   port: 443
@@ -39,6 +46,7 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - Wcliam
   - 🇷🇺 俄罗斯 (Russia) 02 - Wcliam
+  - 🇷🇺 俄罗斯 (Russia) 03 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -46,5 +54,6 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - Wcliam
   - 🇷🇺 俄罗斯 (Russia) 02 - Wcliam
+  - 🇷🇺 俄罗斯 (Russia) 03 - Wcliam
 rules:
 - MATCH,PROXIES
