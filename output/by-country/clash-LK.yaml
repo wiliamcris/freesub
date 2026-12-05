@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - Wcliam
   type: vless
-  server: 104.18.32.47
+  server: support.zoom.us
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -19,7 +19,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 02 - Wcliam
   type: vless
-  server: 104.18.37.228
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -32,7 +32,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 03 - Wcliam
   type: vless
-  server: 188.114.98.0
+  server: 104.24.197.20
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -45,7 +45,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 04 - Wcliam
   type: vless
-  server: 172.64.154.211
+  server: 104.18.37.228
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -58,57 +58,18 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 05 - Wcliam
   type: vless
-  server: support.zoom.us
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  server: Support.zoom.us
+  port: 80
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: /@Mr_crazy_Heart_Hacker
     headers:
-      Host: free.nadun.store
+      Host: LK-FREE.crazyhearthacker.store
 - name: 🇱🇰 LK 06 - Wcliam
-  type: vless
-  server: 172.64.155.209
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 07 - Wcliam
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 08 - Wcliam
-  type: vless
-  server: 104.18.37.228
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 09 - Wcliam
   type: vless
   server: 8.6.112.86
   port: 8080
@@ -121,9 +82,48 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: 🇱🇰 LK 07 - Wcliam
+  type: vless
+  server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 08 - Wcliam
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 09 - Wcliam
+  type: vless
+  server: 104.18.33.45
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 - name: 🇱🇰 LK 10 - Wcliam
   type: vless
-  server: support.zoom.us
+  server: 104.18.32.47
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -136,7 +136,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 11 - Wcliam
   type: vless
-  server: 104.18.30.133
+  server: 172.64.150.28
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -162,7 +162,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 13 - Wcliam
   type: vless
-  server: 8.6.112.86
+  server: 172.64.146.66
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -188,7 +188,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 15 - Wcliam
   type: vless
-  server: Support.zoom.us
+  server: support.zoom.us
   port: 80
   uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
   udp: true
@@ -198,73 +198,8 @@ proxies:
   ws-opts:
     path: /@Mr_crazy_Heart_Hacker
     headers:
-      Host: LK-FREE.crazyhearthacker.store
+      Host: lk-free.crazyhearthacker.store
 - name: 🇱🇰 LK 16 - Wcliam
-  type: vless
-  server: 170.114.45.6
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 17 - Wcliam
-  type: vless
-  server: 172.64.146.66
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 18 - Wcliam
-  type: vless
-  server: support.zoom.us
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 19 - Wcliam
-  type: vless
-  server: 170.114.45.6
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 20 - Wcliam
-  type: vless
-  server: 172.64.150.28
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 21 - Wcliam
   type: vless
   server: 172.64.154.211
   port: 8080
@@ -277,59 +212,7 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 22 - Wcliam
-  type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 23 - Wcliam
-  type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /@Mr_crazy_Heart_Hacker
-    headers:
-      Host: lk-free.crazyhearthacker.store
-- name: 🇱🇰 LK 24 - Wcliam
-  type: vless
-  server: 8.6.112.4
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇱🇰 LK 25 - Wcliam
-  type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /@Mr_crazy_Heart_Hacker
-    headers:
-      Host: lk-free.crazyhearthacker.store
-- name: 🇱🇰 LK 26 - Wcliam
+- name: 🇱🇰 LK 17 - Wcliam
   type: vless
   server: 170.114.45.6
   port: 8080
@@ -342,7 +225,33 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 27 - Wcliam
+- name: 🇱🇰 LK 18 - Wcliam
+  type: vless
+  server: 104.24.197.20
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 19 - Wcliam
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 20 - Wcliam
   type: vless
   server: 104.18.33.45
   port: 8080
@@ -355,7 +264,59 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🇱🇰 LK 28 - Wcliam
+- name: 🇱🇰 LK 21 - Wcliam
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 22 - Wcliam
+  type: vless
+  server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 23 - Wcliam
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 24 - Wcliam
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 25 - Wcliam
   type: vless
   server: 104.18.30.133
   port: 8080
@@ -368,9 +329,48 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: 🇱🇰 LK 26 - Wcliam
+  type: vless
+  server: 8.6.112.86
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 27 - Wcliam
+  type: vless
+  server: 172.64.146.66
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 28 - Wcliam
+  type: vless
+  server: 188.114.98.0
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 - name: 🇱🇰 LK 29 - Wcliam
   type: vless
-  server: support.zoom.us
+  server: 104.18.32.47
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -396,7 +396,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 31 - Wcliam
   type: vless
-  server: 104.18.37.228
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -409,7 +409,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 32 - Wcliam
   type: vless
-  server: 8.6.112.86
+  server: 172.64.154.211
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -422,7 +422,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 33 - Wcliam
   type: vless
-  server: 188.114.98.0
+  server: 104.16.149.244
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -435,7 +435,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 34 - Wcliam
   type: vless
-  server: 104.18.30.133
+  server: support.zoom.us
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -448,7 +448,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 35 - Wcliam
   type: vless
-  server: 104.18.30.133
+  server: 104.18.41.190
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -461,7 +461,59 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 36 - Wcliam
   type: vless
+  server: 104.16.149.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 37 - Wcliam
+  type: vless
   server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 38 - Wcliam
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 39 - Wcliam
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 40 - Wcliam
+  type: vless
+  server: 188.114.99.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -513,6 +565,10 @@ proxy-groups:
   - 🇱🇰 LK 34 - Wcliam
   - 🇱🇰 LK 35 - Wcliam
   - 🇱🇰 LK 36 - Wcliam
+  - 🇱🇰 LK 37 - Wcliam
+  - 🇱🇰 LK 38 - Wcliam
+  - 🇱🇰 LK 39 - Wcliam
+  - 🇱🇰 LK 40 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -554,5 +610,9 @@ proxy-groups:
   - 🇱🇰 LK 34 - Wcliam
   - 🇱🇰 LK 35 - Wcliam
   - 🇱🇰 LK 36 - Wcliam
+  - 🇱🇰 LK 37 - Wcliam
+  - 🇱🇰 LK 38 - Wcliam
+  - 🇱🇰 LK 39 - Wcliam
+  - 🇱🇰 LK 40 - Wcliam
 rules:
 - MATCH,PROXIES
