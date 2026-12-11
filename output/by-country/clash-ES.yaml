@@ -27,7 +27,7 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: ios
 - name: 🇪🇸 西班牙 (Spain) 03 - Wcliam
   type: vless
   server: 212.227.235.66
@@ -53,54 +53,6 @@ proxies:
   servername: www.apple.com
   client-fingerprint: safari
 - name: 🇪🇸 西班牙 (Spain) 05 - Wcliam
-  type: vless
-  server: 212.227.235.66
-  port: 2053
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 06 - Wcliam
-  type: vless
-  server: 212.227.235.66
-  port: 2053
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-  servername: www.apple.com
-  client-fingerprint: ios
-- name: 🇪🇸 西班牙 (Spain) 07 - Wcliam
-  type: vless
-  server: 212.227.235.66
-  port: 2053
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 08 - Wcliam
-  type: vless
-  server: 212.227.235.66
-  port: 2053
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-  servername: www.apple.com
-  client-fingerprint: edge
-- name: 🇪🇸 西班牙 (Spain) 09 - Wcliam
   type: ss
   server: 108.181.121.170
   port: 443
@@ -117,10 +69,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 03 - Wcliam
   - 🇪🇸 西班牙 (Spain) 04 - Wcliam
   - 🇪🇸 西班牙 (Spain) 05 - Wcliam
-  - 🇪🇸 西班牙 (Spain) 06 - Wcliam
-  - 🇪🇸 西班牙 (Spain) 07 - Wcliam
-  - 🇪🇸 西班牙 (Spain) 08 - Wcliam
-  - 🇪🇸 西班牙 (Spain) 09 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -131,9 +79,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 03 - Wcliam
   - 🇪🇸 西班牙 (Spain) 04 - Wcliam
   - 🇪🇸 西班牙 (Spain) 05 - Wcliam
-  - 🇪🇸 西班牙 (Spain) 06 - Wcliam
-  - 🇪🇸 西班牙 (Spain) 07 - Wcliam
-  - 🇪🇸 西班牙 (Spain) 08 - Wcliam
-  - 🇪🇸 西班牙 (Spain) 09 - Wcliam
 rules:
 - MATCH,PROXIES
