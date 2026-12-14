@@ -5,20 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - Wcliam
-  type: ss
-  server: leviko-ch3479.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 02 - Wcliam
-  type: ss
-  server: 208.69.78.133
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
-  udp: true
-- name: 🇨🇭 CH 03 - Wcliam
   type: vless
   server: 208.69.78.217
   port: 2053
@@ -29,27 +15,46 @@ proxies:
   reality-opts:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
   servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇨🇭 CH 04 - Wcliam
+  client-fingerprint: chrome
+- name: 🇨🇭 CH 02 - Wcliam
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇨🇭 CH 03 - Wcliam
   type: ss
   server: 79.127.184.75
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 05 - Wcliam
+- name: 🇨🇭 CH 04 - Wcliam
   type: ss
   server: 23.166.88.127
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 06 - Wcliam
+- name: 🇨🇭 CH 05 - Wcliam
   type: ss
   server: 79.127.184.104
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 06 - Wcliam
+  type: ss
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
   udp: true
 - name: 🇨🇭 CH 07 - Wcliam
   type: vless
@@ -62,112 +67,7 @@ proxies:
   reality-opts:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
   servername: www.apple.com
-  client-fingerprint: ios
-- name: 🇨🇭 CH 08 - Wcliam
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇨🇭 CH 09 - Wcliam
-  type: ss
-  server: leviko-ch2300.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 10 - Wcliam
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇨🇭 CH 11 - Wcliam
-  type: ss
-  server: 23.166.88.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 12 - Wcliam
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇨🇭 CH 13 - Wcliam
-  type: ss
-  server: leviko-ch0305.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 14 - Wcliam
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: random
-- name: 🇨🇭 CH 15 - Wcliam
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇨🇭 CH 16 - Wcliam
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇨🇭 CH 17 - Wcliam
-  type: vless
-  server: 208.69.78.217
-  port: 2053
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-  servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -180,16 +80,6 @@ proxy-groups:
   - 🇨🇭 CH 05 - Wcliam
   - 🇨🇭 CH 06 - Wcliam
   - 🇨🇭 CH 07 - Wcliam
-  - 🇨🇭 CH 08 - Wcliam
-  - 🇨🇭 CH 09 - Wcliam
-  - 🇨🇭 CH 10 - Wcliam
-  - 🇨🇭 CH 11 - Wcliam
-  - 🇨🇭 CH 12 - Wcliam
-  - 🇨🇭 CH 13 - Wcliam
-  - 🇨🇭 CH 14 - Wcliam
-  - 🇨🇭 CH 15 - Wcliam
-  - 🇨🇭 CH 16 - Wcliam
-  - 🇨🇭 CH 17 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -202,15 +92,5 @@ proxy-groups:
   - 🇨🇭 CH 05 - Wcliam
   - 🇨🇭 CH 06 - Wcliam
   - 🇨🇭 CH 07 - Wcliam
-  - 🇨🇭 CH 08 - Wcliam
-  - 🇨🇭 CH 09 - Wcliam
-  - 🇨🇭 CH 10 - Wcliam
-  - 🇨🇭 CH 11 - Wcliam
-  - 🇨🇭 CH 12 - Wcliam
-  - 🇨🇭 CH 13 - Wcliam
-  - 🇨🇭 CH 14 - Wcliam
-  - 🇨🇭 CH 15 - Wcliam
-  - 🇨🇭 CH 16 - Wcliam
-  - 🇨🇭 CH 17 - Wcliam
 rules:
 - MATCH,PROXIES
