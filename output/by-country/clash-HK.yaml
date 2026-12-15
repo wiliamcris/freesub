@@ -5,14 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - Wcliam
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ekb.eg
+  servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - Wcliam
   type: vless
   server: 91.199.84.134
@@ -21,15 +23,37 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: speedtest.net
+  servername: ekb.eg
 - name: 🇭🇰 中国香港 (Hong Kong) 03 - Wcliam
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - Wcliam
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - Wcliam
   type: ss
   server: 38.207.142.92
   port: 3443
   cipher: chacha20-ietf-poly1305
   password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
   udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - Wcliam
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - Wcliam
   type: vless
   server: 91.199.84.134
   port: 443
@@ -38,20 +62,89 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: speedtest.net
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - Wcliam
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - Wcliam
   type: ss
   server: 47.242.116.137
   port: 10612
   cipher: aes-256-gcm
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - Wcliam
-  type: ss
-  server: 47.242.116.137
-  port: 10612
-  cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - Wcliam
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - Wcliam
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - Wcliam
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtest.net
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - Wcliam
+  type: vless
+  server: 210.0.244.253
+  port: 443
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - Wcliam
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - Wcliam
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - Wcliam
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -63,6 +156,14 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 04 - Wcliam
   - 🇭🇰 中国香港 (Hong Kong) 05 - Wcliam
   - 🇭🇰 中国香港 (Hong Kong) 06 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 07 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 08 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 09 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 10 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 11 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 12 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 13 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 14 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -74,5 +175,13 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 04 - Wcliam
   - 🇭🇰 中国香港 (Hong Kong) 05 - Wcliam
   - 🇭🇰 中国香港 (Hong Kong) 06 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 07 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 08 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 09 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 10 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 11 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 12 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 13 - Wcliam
+  - 🇭🇰 中国香港 (Hong Kong) 14 - Wcliam
 rules:
 - MATCH,PROXIES
