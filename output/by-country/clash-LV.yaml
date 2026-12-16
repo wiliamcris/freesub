@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - Wcliam
   type: vmess
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -37,94 +37,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇻 LV 04 - Wcliam
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 05 - Wcliam
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 06 - Wcliam
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 07 - Wcliam
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 08 - Wcliam
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 09 - Wcliam
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 10 - Wcliam
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 11 - Wcliam
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -133,14 +45,6 @@ proxy-groups:
   - 🇱🇻 LV 01 - Wcliam
   - 🇱🇻 LV 02 - Wcliam
   - 🇱🇻 LV 03 - Wcliam
-  - 🇱🇻 LV 04 - Wcliam
-  - 🇱🇻 LV 05 - Wcliam
-  - 🇱🇻 LV 06 - Wcliam
-  - 🇱🇻 LV 07 - Wcliam
-  - 🇱🇻 LV 08 - Wcliam
-  - 🇱🇻 LV 09 - Wcliam
-  - 🇱🇻 LV 10 - Wcliam
-  - 🇱🇻 LV 11 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -149,13 +53,5 @@ proxy-groups:
   - 🇱🇻 LV 01 - Wcliam
   - 🇱🇻 LV 02 - Wcliam
   - 🇱🇻 LV 03 - Wcliam
-  - 🇱🇻 LV 04 - Wcliam
-  - 🇱🇻 LV 05 - Wcliam
-  - 🇱🇻 LV 06 - Wcliam
-  - 🇱🇻 LV 07 - Wcliam
-  - 🇱🇻 LV 08 - Wcliam
-  - 🇱🇻 LV 09 - Wcliam
-  - 🇱🇻 LV 10 - Wcliam
-  - 🇱🇻 LV 11 - Wcliam
 rules:
 - MATCH,PROXIES
