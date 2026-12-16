@@ -36,6 +36,72 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: 147.136.86.6
+- name: 🇳🇵 NP 04 - Wcliam
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 05 - Wcliam
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 06 - Wcliam
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 07 - Wcliam
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 147.136.86.6
+- name: 🇳🇵 NP 08 - Wcliam
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 09 - Wcliam
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
 proxy-groups:
 - name: PROXIES
@@ -45,6 +111,12 @@ proxy-groups:
   - 🇳🇵 NP 01 - Wcliam
   - 🇳🇵 NP 02 - Wcliam
   - 🇳🇵 NP 03 - Wcliam
+  - 🇳🇵 NP 04 - Wcliam
+  - 🇳🇵 NP 05 - Wcliam
+  - 🇳🇵 NP 06 - Wcliam
+  - 🇳🇵 NP 07 - Wcliam
+  - 🇳🇵 NP 08 - Wcliam
+  - 🇳🇵 NP 09 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +125,11 @@ proxy-groups:
   - 🇳🇵 NP 01 - Wcliam
   - 🇳🇵 NP 02 - Wcliam
   - 🇳🇵 NP 03 - Wcliam
+  - 🇳🇵 NP 04 - Wcliam
+  - 🇳🇵 NP 05 - Wcliam
+  - 🇳🇵 NP 06 - Wcliam
+  - 🇳🇵 NP 07 - Wcliam
+  - 🇳🇵 NP 08 - Wcliam
+  - 🇳🇵 NP 09 - Wcliam
 rules:
 - MATCH,PROXIES

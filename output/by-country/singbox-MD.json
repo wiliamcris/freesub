@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇪 IE 01 - Wcliam"
+        "🇲🇩 MD 01 - Wcliam",
+        "🇲🇩 MD 02 - Wcliam",
+        "🇲🇩 MD 03 - Wcliam",
+        "🇲🇩 MD 04 - Wcliam",
+        "🇲🇩 MD 05 - Wcliam"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇪 IE 01 - Wcliam"
+        "🇲🇩 MD 01 - Wcliam",
+        "🇲🇩 MD 02 - Wcliam",
+        "🇲🇩 MD 03 - Wcliam",
+        "🇲🇩 MD 04 - Wcliam",
+        "🇲🇩 MD 05 - Wcliam"
       ],
       "url": "https://www.google.com/generate_204"
     },
