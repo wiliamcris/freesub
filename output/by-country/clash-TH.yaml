@@ -58,8 +58,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 06 - Wcliam
+  type: ss
+  server: 158.173.247.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇭 TH 07 - Wcliam
   type: vmess
   server: 158.173.247.130
   port: 11371
@@ -70,13 +77,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 07 - Wcliam
-  type: ss
-  server: 158.173.247.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇹🇭 TH 08 - Wcliam
   type: vmess
   server: 158.173.247.130
@@ -98,7 +98,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇭 TH 10 - Wcliam
   type: vless
   server: aisplay.ais.co.th
@@ -112,6 +112,28 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 TH 11 - Wcliam
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 12 - Wcliam
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -127,6 +149,8 @@ proxy-groups:
   - 🇹🇭 TH 08 - Wcliam
   - 🇹🇭 TH 09 - Wcliam
   - 🇹🇭 TH 10 - Wcliam
+  - 🇹🇭 TH 11 - Wcliam
+  - 🇹🇭 TH 12 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -142,5 +166,7 @@ proxy-groups:
   - 🇹🇭 TH 08 - Wcliam
   - 🇹🇭 TH 09 - Wcliam
   - 🇹🇭 TH 10 - Wcliam
+  - 🇹🇭 TH 11 - Wcliam
+  - 🇹🇭 TH 12 - Wcliam
 rules:
 - MATCH,PROXIES
