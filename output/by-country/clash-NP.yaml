@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 04 - Wcliam
   type: vmess
   server: 147.136.86.6
@@ -80,30 +80,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 08 - Wcliam
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 09 - Wcliam
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 10 - Wcliam
   type: vmess
   server: 147.136.86.6
   port: 11371
@@ -127,8 +105,6 @@ proxy-groups:
   - 🇳🇵 NP 06 - Wcliam
   - 🇳🇵 NP 07 - Wcliam
   - 🇳🇵 NP 08 - Wcliam
-  - 🇳🇵 NP 09 - Wcliam
-  - 🇳🇵 NP 10 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -142,7 +118,5 @@ proxy-groups:
   - 🇳🇵 NP 06 - Wcliam
   - 🇳🇵 NP 07 - Wcliam
   - 🇳🇵 NP 08 - Wcliam
-  - 🇳🇵 NP 09 - Wcliam
-  - 🇳🇵 NP 10 - Wcliam
 rules:
 - MATCH,PROXIES
