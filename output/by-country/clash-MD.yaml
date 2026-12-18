@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇲🇩 MD 02 - Wcliam
   type: ss
   server: 158.173.196.82
@@ -23,6 +23,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇲🇩 MD 03 - Wcliam
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇩 MD 04 - Wcliam
   type: vmess
   server: 158.173.196.72
   port: 1270
@@ -32,14 +39,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇲🇩 MD 04 - Wcliam
-  type: ss
-  server: 158.173.196.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select

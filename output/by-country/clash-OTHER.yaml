@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - Wcliam
   type: vless
-  server: 104.16.10.9
+  server: 104.16.10.56
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -20,60 +20,18 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - Wcliam
   type: vless
-  server: cf.877774.xyz
+  server: 172.67.156.147
   port: 443
-  uuid: 4c6f143f-21df-3ac5-8ef0-385000000000
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: plain.d346dgss.workers.dev
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /sync
+    path: /tyxyws
     headers:
-      Host: plain.d346dgss.workers.dev
-- name: 🌐 其他地区 (Other) 03 - Wcliam
-  type: vless
-  server: 172.64.150.205
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 04 - Wcliam
-  type: vless
-  server: 172.64.150.13
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 05 - Wcliam
-  type: vless
-  server: 104.26.14.111
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,9 +39,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - Wcliam
   - 🌐 其他地区 (Other) 02 - Wcliam
-  - 🌐 其他地区 (Other) 03 - Wcliam
-  - 🌐 其他地区 (Other) 04 - Wcliam
-  - 🌐 其他地区 (Other) 05 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,8 +46,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - Wcliam
   - 🌐 其他地区 (Other) 02 - Wcliam
-  - 🌐 其他地区 (Other) 03 - Wcliam
-  - 🌐 其他地区 (Other) 04 - Wcliam
-  - 🌐 其他地区 (Other) 05 - Wcliam
 rules:
 - MATCH,PROXIES
