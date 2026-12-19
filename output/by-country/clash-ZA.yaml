@@ -6,10 +6,10 @@ log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - Wcliam
   type: ss
-  server: 102.37.156.224
-  port: 443
+  server: 102.133.165.160
+  port: 16233
   cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
   udp: true
 - name: 🇿🇦 ZA 02 - Wcliam
   type: vmess
@@ -34,6 +34,13 @@ proxies:
   skip-cert-verify: true
   servername: 217.217.207.17
 - name: 🇿🇦 ZA 04 - Wcliam
+  type: ss
+  server: 102.133.229.172
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: YY8xh7yRmHQmwqWf
+  udp: true
+- name: 🇿🇦 ZA 05 - Wcliam
   type: vmess
   server: 217.217.207.17
   port: 1270
@@ -44,12 +51,12 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 217.217.207.17
-- name: 🇿🇦 ZA 05 - Wcliam
+- name: 🇿🇦 ZA 06 - Wcliam
   type: ss
-  server: 102.133.165.160
-  port: 16233
+  server: 102.37.156.224
+  port: 443
   cipher: chacha20-ietf-poly1305
-  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  password: aduB9HGxQHjA2SBMRjkHX6
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -61,6 +68,7 @@ proxy-groups:
   - 🇿🇦 ZA 03 - Wcliam
   - 🇿🇦 ZA 04 - Wcliam
   - 🇿🇦 ZA 05 - Wcliam
+  - 🇿🇦 ZA 06 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -71,5 +79,6 @@ proxy-groups:
   - 🇿🇦 ZA 03 - Wcliam
   - 🇿🇦 ZA 04 - Wcliam
   - 🇿🇦 ZA 05 - Wcliam
+  - 🇿🇦 ZA 06 - Wcliam
 rules:
 - MATCH,PROXIES
