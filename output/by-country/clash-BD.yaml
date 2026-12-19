@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇧🇩 BD 01 - Wcliam
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇧🇩 BD 03 - Wcliam
   type: vmess
   server: 155.117.215.15
@@ -36,11 +36,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇧🇩 BD 04 - Wcliam
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -50,8 +50,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 05 - Wcliam
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -61,8 +61,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 06 - Wcliam
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -72,8 +72,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 07 - Wcliam
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -109,7 +109,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 155.117.215.15
+  servername: ''
 - name: 🇧🇩 BD 11 - Wcliam
   type: vmess
   server: 155.117.215.15
@@ -120,7 +120,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 12 - Wcliam
   type: vmess
   server: 155.117.215.8
@@ -131,8 +131,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇧🇩 BD 13 - Wcliam
+  type: vmess
+  server: 155.117.215.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇧🇩 BD 14 - Wcliam
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇩 BD 15 - Wcliam
   type: ss
   server: 155.117.215.18
   port: 19999
@@ -157,6 +179,8 @@ proxy-groups:
   - 🇧🇩 BD 11 - Wcliam
   - 🇧🇩 BD 12 - Wcliam
   - 🇧🇩 BD 13 - Wcliam
+  - 🇧🇩 BD 14 - Wcliam
+  - 🇧🇩 BD 15 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -175,5 +199,7 @@ proxy-groups:
   - 🇧🇩 BD 11 - Wcliam
   - 🇧🇩 BD 12 - Wcliam
   - 🇧🇩 BD 13 - Wcliam
+  - 🇧🇩 BD 14 - Wcliam
+  - 🇧🇩 BD 15 - Wcliam
 rules:
 - MATCH,PROXIES
