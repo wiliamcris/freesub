@@ -6,15 +6,6 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - Wcliam
   type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 02 - Wcliam
-  type: vless
   server: 144.31.171.1
   port: 443
   uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
@@ -22,7 +13,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 02 - Wcliam
+  type: vless
+  server: 212.189.119.153
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
 - name: 🇵🇱 PL 03 - Wcliam
+  type: ss
+  server: 84.20.4.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 04 - Wcliam
   type: vmess
   server: 84.20.4.84
   port: 1270
@@ -33,7 +40,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇱 PL 04 - Wcliam
+- name: 🇵🇱 PL 05 - Wcliam
   type: vless
   server: 144.31.171.1
   port: 443
@@ -42,13 +49,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 05 - Wcliam
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇵🇱 PL 06 - Wcliam
   type: vless
   server: 144.31.171.20
@@ -59,14 +59,16 @@ proxies:
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 07 - Wcliam
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  type: vmess
+  server: 178.95.224.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: pl2.omgcloud.ru
+  servername: None
 - name: 🇵🇱 PL 08 - Wcliam
   type: ss
   server: 178.95.224.9
@@ -93,15 +95,6 @@ proxies:
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 11 - Wcliam
-  type: vless
-  server: 78.232.32.197
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: a7hyvz.qevdul.ir
-- name: 🇵🇱 PL 12 - Wcliam
   type: vmess
   server: 178.95.224.15
   port: 11371
@@ -111,19 +104,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.95.224.15
-- name: 🇵🇱 PL 13 - Wcliam
-  type: vmess
-  server: 178.95.224.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  servername: None
+- name: 🇵🇱 PL 12 - Wcliam
+  type: vless
+  server: 212.189.119.151
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇵🇱 PL 14 - Wcliam
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 13 - Wcliam
   type: vless
   server: 144.31.171.12
   port: 443
@@ -132,36 +123,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 14 - Wcliam
+  type: vless
+  server: 78.232.32.197
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
 - name: 🇵🇱 PL 15 - Wcliam
-  type: vmess
-  server: 178.95.224.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇵🇱 PL 16 - Wcliam
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 17 - Wcliam
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 18 - Wcliam
   type: vless
   server: 144.31.171.20
   port: 443
@@ -170,17 +141,60 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 19 - Wcliam
-  type: vmess
-  server: 178.95.224.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇵🇱 PL 16 - Wcliam
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.95.224.8
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 17 - Wcliam
+  type: vless
+  server: 78.232.2.237
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 18 - Wcliam
+  type: vless
+  server: 78.232.4.205
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 19 - Wcliam
+  type: vless
+  server: 78.232.6.168
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 20 - Wcliam
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 21 - Wcliam
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -205,6 +219,8 @@ proxy-groups:
   - 🇵🇱 PL 17 - Wcliam
   - 🇵🇱 PL 18 - Wcliam
   - 🇵🇱 PL 19 - Wcliam
+  - 🇵🇱 PL 20 - Wcliam
+  - 🇵🇱 PL 21 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -229,5 +245,7 @@ proxy-groups:
   - 🇵🇱 PL 17 - Wcliam
   - 🇵🇱 PL 18 - Wcliam
   - 🇵🇱 PL 19 - Wcliam
+  - 🇵🇱 PL 20 - Wcliam
+  - 🇵🇱 PL 21 - Wcliam
 rules:
 - MATCH,PROXIES
