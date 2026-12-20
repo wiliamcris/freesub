@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - Wcliam"
+        "🇦🇱 AL 01 - Wcliam",
+        "🇦🇱 AL 02 - Wcliam",
+        "🇦🇱 AL 03 - Wcliam",
+        "🇦🇱 AL 04 - Wcliam",
+        "🇦🇱 AL 05 - Wcliam"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - Wcliam"
+        "🇦🇱 AL 01 - Wcliam",
+        "🇦🇱 AL 02 - Wcliam",
+        "🇦🇱 AL 03 - Wcliam",
+        "🇦🇱 AL 04 - Wcliam",
+        "🇦🇱 AL 05 - Wcliam"
       ],
       "url": "https://www.google.com/generate_204"
     },
