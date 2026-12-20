@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇱🇻 LV 02 - Wcliam
   type: vless
   server: 45.38.143.210
@@ -37,7 +37,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
