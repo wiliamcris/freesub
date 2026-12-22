@@ -6,61 +6,100 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - Wcliam
   type: vless
-  server: 104.21.84.217
+  server: 104.18.41.190
   port: 443
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ws.holograms.media
+  servername: ex3r.qzz.io
   network: ws
   ws-opts:
-    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /sg-orcl
     headers:
-      Host: ws.holograms.media
+      Host: ex3r.qzz.io
 - name: 🌐 其他地区 (Other) 02 - Wcliam
   type: vless
-  server: 172.67.74.177
-  port: 8443
-  uuid: 75689fde-9424-4005-aece-5718bb202b8a
+  server: 172.64.149.65
+  port: 443
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lfk45ky1.zibayeman.com
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: lfk45ky1.zibayeman.com
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
 - name: 🌐 其他地区 (Other) 03 - Wcliam
-  type: vmess
-  server: 188.114.99.137
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /ws
+    path: /
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
 - name: 🌐 其他地区 (Other) 04 - Wcliam
   type: vless
-  server: 104.26.14.111
-  port: 8443
-  uuid: 75689fde-9424-4005-aece-5718bb202b8a
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /Telegram-XV2ry2?ed=2048
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+- name: 🌐 其他地区 (Other) 05 - Wcliam
+  type: vless
+  server: 104.27.124.133
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lfk45ky1.zibayeman.com
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  network: ws
+  ws-opts:
+    path: /api/ws
+    headers:
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+- name: 🌐 其他地区 (Other) 06 - Wcliam
+  type: vless
+  server: 104.18.42.54
+  port: 2083
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: newwk1.f1w.de5.net
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: lfk45ky1.zibayeman.com
+      Host: newwk1.f1w.de5.net
+- name: 🌐 其他地区 (Other) 07 - Wcliam
+  type: vless
+  server: 104.27.110.37
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  network: ws
+  ws-opts:
+    path: /api/ws
+    headers:
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -70,6 +109,9 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - Wcliam
   - 🌐 其他地区 (Other) 03 - Wcliam
   - 🌐 其他地区 (Other) 04 - Wcliam
+  - 🌐 其他地区 (Other) 05 - Wcliam
+  - 🌐 其他地区 (Other) 06 - Wcliam
+  - 🌐 其他地区 (Other) 07 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -79,5 +121,8 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - Wcliam
   - 🌐 其他地区 (Other) 03 - Wcliam
   - 🌐 其他地区 (Other) 04 - Wcliam
+  - 🌐 其他地区 (Other) 05 - Wcliam
+  - 🌐 其他地区 (Other) 06 - Wcliam
+  - 🌐 其他地区 (Other) 07 - Wcliam
 rules:
 - MATCH,PROXIES
