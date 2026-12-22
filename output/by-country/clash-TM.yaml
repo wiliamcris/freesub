@@ -13,18 +13,7 @@ proxies:
   udp: true
 - name: 🇹🇲 TM 02 - Wcliam
   type: vmess
-  server: 212.60.154.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇲 TM 03 - Wcliam
-  type: vmess
-  server: 212.60.154.8
+  server: 212.60.154.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -32,11 +21,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇹🇲 TM 04 - Wcliam
+  servername: None
+- name: 🇹🇲 TM 03 - Wcliam
   type: vmess
   server: 212.60.154.6
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇲 TM 04 - Wcliam
+  type: vmess
+  server: 212.60.154.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -54,11 +54,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 212.60.154.15
+  servername: ''
 - name: 🇹🇲 TM 06 - Wcliam
   type: vmess
-  server: 212.60.154.17
-  port: 1270
+  server: 212.60.154.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto

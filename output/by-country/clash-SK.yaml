@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 02 - Wcliam
   type: vmess
-  server: 178.83.150.8
+  server: 217.79.119.67
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,48 +39,19 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 04 - Wcliam
   type: vmess
-  server: 217.79.119.67
-  port: 1270
+  server: 178.83.150.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇸🇰 SK 05 - Wcliam
   type: vmess
-  server: 178.83.150.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 06 - Wcliam
-  type: ss
-  server: 217.79.119.67
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇰 SK 07 - Wcliam
-  type: vmess
-  server: 217.79.119.67
+  server: 178.83.150.8
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 08 - Wcliam
-  type: vmess
-  server: 178.83.150.6
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -98,9 +69,6 @@ proxy-groups:
   - 🇸🇰 SK 03 - Wcliam
   - 🇸🇰 SK 04 - Wcliam
   - 🇸🇰 SK 05 - Wcliam
-  - 🇸🇰 SK 06 - Wcliam
-  - 🇸🇰 SK 07 - Wcliam
-  - 🇸🇰 SK 08 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -111,8 +79,5 @@ proxy-groups:
   - 🇸🇰 SK 03 - Wcliam
   - 🇸🇰 SK 04 - Wcliam
   - 🇸🇰 SK 05 - Wcliam
-  - 🇸🇰 SK 06 - Wcliam
-  - 🇸🇰 SK 07 - Wcliam
-  - 🇸🇰 SK 08 - Wcliam
 rules:
 - MATCH,PROXIES
