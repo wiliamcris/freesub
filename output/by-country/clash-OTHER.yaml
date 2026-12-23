@@ -5,36 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - Wcliam
-  type: vmess
-  server: 104.18.37.116
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 02 - Wcliam
-  type: vmess
-  server: 104.16.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 03 - Wcliam
   type: vless
   server: 104.21.84.217
   port: 443
@@ -48,39 +18,9 @@ proxies:
     path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
       Host: ws.holograms.media
-- name: 🌐 其他地区 (Other) 04 - Wcliam
-  type: vless
-  server: 104.17.145.43
-  port: 8443
-  uuid: 9955847f-fa71-4179-8123-1a30c275f51a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: uk.safebridge.ir
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uk.safebridge.ir
-- name: 🌐 其他地区 (Other) 05 - Wcliam
+- name: 🌐 其他地区 (Other) 02 - Wcliam
   type: vmess
-  server: 104.18.37.116
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 06 - Wcliam
-  type: vmess
-  server: 104.24.0.1
+  server: 104.26.0.1
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -94,19 +34,20 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 07 - Wcliam
+- name: 🌐 其他地区 (Other) 03 - Wcliam
   type: vmess
-  server: 104.21.7.133
-  port: 80
+  server: 172.67.187.145
+  port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: vmess.lbw666.dpdns.org
   network: ws
   ws-opts:
-    path: /ws
+    path: /ws?ed=2048
     headers:
       Host: vmess.lbw666.dpdns.org
 proxy-groups:
@@ -117,10 +58,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - Wcliam
   - 🌐 其他地区 (Other) 02 - Wcliam
   - 🌐 其他地区 (Other) 03 - Wcliam
-  - 🌐 其他地区 (Other) 04 - Wcliam
-  - 🌐 其他地区 (Other) 05 - Wcliam
-  - 🌐 其他地区 (Other) 06 - Wcliam
-  - 🌐 其他地区 (Other) 07 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -129,9 +66,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - Wcliam
   - 🌐 其他地区 (Other) 02 - Wcliam
   - 🌐 其他地区 (Other) 03 - Wcliam
-  - 🌐 其他地区 (Other) 04 - Wcliam
-  - 🌐 其他地区 (Other) 05 - Wcliam
-  - 🌐 其他地区 (Other) 06 - Wcliam
-  - 🌐 其他地区 (Other) 07 - Wcliam
 rules:
 - MATCH,PROXIES
