@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 MY 01 - Wcliam
-  type: ss
-  server: 152.233.3.33
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 02 - Wcliam
   type: vmess
   server: 152.233.3.33
   port: 1270
@@ -22,27 +15,60 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇾 MY 03 - Wcliam
-  type: ss
-  server: 151.244.14.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 04 - Wcliam
-  type: ss
-  server: 151.244.14.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇾 MY 05 - Wcliam
+- name: 🇲🇾 MY 02 - Wcliam
   type: ss
   server: 152.233.3.33
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇲🇾 MY 03 - Wcliam
+  type: ss
+  server: 152.233.3.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 04 - Wcliam
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 05 - Wcliam
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇾 MY 06 - Wcliam
+  type: ss
+  server: 151.244.14.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 MY 07 - Wcliam
+  type: vmess
+  server: 152.233.3.33
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +79,8 @@ proxy-groups:
   - 🇲🇾 MY 03 - Wcliam
   - 🇲🇾 MY 04 - Wcliam
   - 🇲🇾 MY 05 - Wcliam
+  - 🇲🇾 MY 06 - Wcliam
+  - 🇲🇾 MY 07 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -63,5 +91,7 @@ proxy-groups:
   - 🇲🇾 MY 03 - Wcliam
   - 🇲🇾 MY 04 - Wcliam
   - 🇲🇾 MY 05 - Wcliam
+  - 🇲🇾 MY 06 - Wcliam
+  - 🇲🇾 MY 07 - Wcliam
 rules:
 - MATCH,PROXIES

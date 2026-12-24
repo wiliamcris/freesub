@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇵🇭 PH 01 - Wcliam
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -25,29 +25,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇵🇭 PH 03 - Wcliam
   type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇵🇭 PH 04 - Wcliam
-  type: ss
-  server: 217.119.143.20
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇭 PH 05 - Wcliam
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -55,10 +37,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 06 - Wcliam
+- name: 🇵🇭 PH 04 - Wcliam
   type: vmess
   server: 217.119.143.8
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇵🇭 PH 05 - Wcliam
+  type: ss
+  server: 217.119.143.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇭 PH 06 - Wcliam
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -76,18 +76,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 08 - Wcliam
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.119.143.8
+  servername: ''
 - name: 🇵🇭 PH 09 - Wcliam
   type: vmess
   server: 217.119.143.8
@@ -98,7 +98,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 10 - Wcliam
   type: vmess
   server: 217.119.143.8
@@ -112,15 +112,15 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 11 - Wcliam
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 12 - Wcliam
   type: vmess
   server: 217.119.143.10
@@ -131,7 +131,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇵🇭 PH 13 - Wcliam
   type: ss
   server: 217.119.143.11
@@ -149,31 +149,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇵🇭 PH 15 - Wcliam
   type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 16 - Wcliam
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.119.143.10
-- name: 🇵🇭 PH 17 - Wcliam
-  type: vmess
   server: 217.119.143.8
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -183,39 +161,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇵🇭 PH 18 - Wcliam
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 19 - Wcliam
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇭 PH 20 - Wcliam
-  type: vmess
-  server: 217.119.143.8
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -236,11 +181,6 @@ proxy-groups:
   - 🇵🇭 PH 13 - Wcliam
   - 🇵🇭 PH 14 - Wcliam
   - 🇵🇭 PH 15 - Wcliam
-  - 🇵🇭 PH 16 - Wcliam
-  - 🇵🇭 PH 17 - Wcliam
-  - 🇵🇭 PH 18 - Wcliam
-  - 🇵🇭 PH 19 - Wcliam
-  - 🇵🇭 PH 20 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -261,10 +201,5 @@ proxy-groups:
   - 🇵🇭 PH 13 - Wcliam
   - 🇵🇭 PH 14 - Wcliam
   - 🇵🇭 PH 15 - Wcliam
-  - 🇵🇭 PH 16 - Wcliam
-  - 🇵🇭 PH 17 - Wcliam
-  - 🇵🇭 PH 18 - Wcliam
-  - 🇵🇭 PH 19 - Wcliam
-  - 🇵🇭 PH 20 - Wcliam
 rules:
 - MATCH,PROXIES

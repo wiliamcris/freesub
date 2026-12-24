@@ -5,24 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - Wcliam
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇰 LK 02 - Wcliam
   type: vmess
-  server: 95.134.118.8
-  port: 1270
+  server: 95.134.118.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 03 - Wcliam
+  servername: xmfhlpy.com
+- name: 🇱🇰 LK 02 - Wcliam
   type: vmess
   server: 95.134.118.15
   port: 11371
@@ -33,10 +26,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 04 - Wcliam
+- name: 🇱🇰 LK 03 - Wcliam
   type: vmess
-  server: 158.173.246.98
-  port: 11371
+  server: 95.134.118.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -44,6 +37,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇰 LK 04 - Wcliam
+  type: vmess
+  server: 95.134.118.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇱🇰 LK 05 - Wcliam
   type: vmess
   server: 95.134.118.6
@@ -56,27 +60,23 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇱🇰 LK 06 - Wcliam
-  type: vmess
-  server: 95.134.118.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇱🇰 LK 07 - Wcliam
   type: vmess
-  server: 95.134.118.8
-  port: 1270
+  server: 158.173.246.98
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇱🇰 LK 08 - Wcliam
   type: vmess
   server: 95.134.118.8
@@ -90,7 +90,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇱🇰 LK 09 - Wcliam
   type: vmess
-  server: 95.134.118.15
+  server: 158.173.246.98
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -109,19 +109,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇰 LK 11 - Wcliam
-  type: vmess
-  server: 95.134.118.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 12 - Wcliam
+- name: 🇱🇰 LK 11 - Wcliam
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -132,7 +121,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 13 - Wcliam
+- name: 🇱🇰 LK 12 - Wcliam
   type: vmess
   server: 95.134.118.8
   port: 1270
@@ -142,7 +131,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
+- name: 🇱🇰 LK 13 - Wcliam
+  type: vmess
+  server: 95.134.118.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 14 - Wcliam
   type: vmess
   server: 95.134.118.15
@@ -156,17 +156,6 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 15 - Wcliam
   type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 16 - Wcliam
-  type: vmess
   server: 95.134.118.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -175,36 +164,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 95.134.118.8
-- name: 🇱🇰 LK 17 - Wcliam
-  type: vmess
-  server: 95.134.118.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 18 - Wcliam
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇰 LK 19 - Wcliam
-  type: vmess
-  server: 95.134.118.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -225,10 +185,6 @@ proxy-groups:
   - 🇱🇰 LK 13 - Wcliam
   - 🇱🇰 LK 14 - Wcliam
   - 🇱🇰 LK 15 - Wcliam
-  - 🇱🇰 LK 16 - Wcliam
-  - 🇱🇰 LK 17 - Wcliam
-  - 🇱🇰 LK 18 - Wcliam
-  - 🇱🇰 LK 19 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -249,9 +205,5 @@ proxy-groups:
   - 🇱🇰 LK 13 - Wcliam
   - 🇱🇰 LK 14 - Wcliam
   - 🇱🇰 LK 15 - Wcliam
-  - 🇱🇰 LK 16 - Wcliam
-  - 🇱🇰 LK 17 - Wcliam
-  - 🇱🇰 LK 18 - Wcliam
-  - 🇱🇰 LK 19 - Wcliam
 rules:
 - MATCH,PROXIES
