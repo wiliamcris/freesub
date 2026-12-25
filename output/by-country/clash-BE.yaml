@@ -6,42 +6,6 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - Wcliam
   type: vmess
-  server: 188.191.111.58
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇪 BE 02 - Wcliam
-  type: ss
-  server: 82.152.192.60
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 03 - Wcliam
-  type: ss
-  server: 188.191.111.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 04 - Wcliam
-  type: vmess
-  server: 82.152.192.118
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.118
-- name: 🇧🇪 BE 05 - Wcliam
-  type: vmess
   server: 82.152.192.151
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -51,7 +15,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 06 - Wcliam
+- name: 🇧🇪 BE 02 - Wcliam
+  type: vmess
+  server: 82.152.192.45
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 03 - Wcliam
   type: vmess
   server: 188.191.111.26
   port: 11371
@@ -61,19 +36,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 188.191.111.26
-- name: 🇧🇪 BE 07 - Wcliam
-  type: vmess
-  server: 82.152.192.21
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.21
-- name: 🇧🇪 BE 08 - Wcliam
+  servername: None
+- name: 🇧🇪 BE 04 - Wcliam
   type: vmess
   server: 82.152.192.110
   port: 1270
@@ -84,6 +48,50 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.110
+- name: 🇧🇪 BE 05 - Wcliam
+  type: vmess
+  server: 188.191.111.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 06 - Wcliam
+  type: vmess
+  server: 82.152.192.151
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.151
+- name: 🇧🇪 BE 07 - Wcliam
+  type: vmess
+  server: 188.191.111.28
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 08 - Wcliam
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.118
 - name: 🇧🇪 BE 09 - Wcliam
   type: vmess
   server: 188.191.111.18
@@ -96,104 +104,6 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇧🇪 BE 10 - Wcliam
-  type: ss
-  server: 82.152.192.95
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 11 - Wcliam
-  type: vmess
-  server: 82.152.192.45
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 12 - Wcliam
-  type: ss
-  server: 195.86.42.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 13 - Wcliam
-  type: vmess
-  server: 188.191.111.28
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 14 - Wcliam
-  type: vmess
-  server: 188.191.111.38
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 15 - Wcliam
-  type: vmess
-  server: 82.152.192.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.233
-- name: 🇧🇪 BE 16 - Wcliam
-  type: ss
-  server: 188.191.111.49
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 17 - Wcliam
-  type: vmess
-  server: 82.152.192.167
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 18 - Wcliam
-  type: vmess
-  server: 82.152.192.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.161
-- name: 🇧🇪 BE 19 - Wcliam
-  type: vmess
-  server: 82.152.192.207
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 20 - Wcliam
   type: vmess
   server: 82.152.192.225
   port: 1270
@@ -204,13 +114,68 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.225
-- name: 🇧🇪 BE 21 - Wcliam
+- name: 🇧🇪 BE 11 - Wcliam
+  type: vmess
+  server: 188.191.111.58
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇧🇪 BE 12 - Wcliam
+  type: vmess
+  server: 82.152.192.167
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 13 - Wcliam
+  type: vmess
+  server: 82.152.192.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.233
+- name: 🇧🇪 BE 14 - Wcliam
   type: ss
   server: 188.191.111.29
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇧🇪 BE 15 - Wcliam
+  type: vmess
+  server: 82.152.192.21
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.21
+- name: 🇧🇪 BE 16 - Wcliam
+  type: vmess
+  server: 82.152.192.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.161
 proxy-groups:
 - name: PROXIES
   type: select
@@ -232,11 +197,6 @@ proxy-groups:
   - 🇧🇪 BE 14 - Wcliam
   - 🇧🇪 BE 15 - Wcliam
   - 🇧🇪 BE 16 - Wcliam
-  - 🇧🇪 BE 17 - Wcliam
-  - 🇧🇪 BE 18 - Wcliam
-  - 🇧🇪 BE 19 - Wcliam
-  - 🇧🇪 BE 20 - Wcliam
-  - 🇧🇪 BE 21 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -258,10 +218,5 @@ proxy-groups:
   - 🇧🇪 BE 14 - Wcliam
   - 🇧🇪 BE 15 - Wcliam
   - 🇧🇪 BE 16 - Wcliam
-  - 🇧🇪 BE 17 - Wcliam
-  - 🇧🇪 BE 18 - Wcliam
-  - 🇧🇪 BE 19 - Wcliam
-  - 🇧🇪 BE 20 - Wcliam
-  - 🇧🇪 BE 21 - Wcliam
 rules:
 - MATCH,PROXIES
