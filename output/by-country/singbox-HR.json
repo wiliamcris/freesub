@@ -6,18 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇷 HR 01 - Wcliam",
-        "🇭🇷 HR 02 - Wcliam",
-        "🇭🇷 HR 03 - Wcliam"
+        "🇭🇷 HR 01 - Wcliam"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇷 HR 01 - Wcliam",
-        "🇭🇷 HR 02 - Wcliam",
-        "🇭🇷 HR 03 - Wcliam"
+        "🇭🇷 HR 01 - Wcliam"
       ],
       "url": "https://www.google.com/generate_204"
     },
