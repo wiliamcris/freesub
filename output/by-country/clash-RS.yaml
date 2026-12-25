@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: 🇷🇸 RS 01 - Wcliam
   type: vmess
+  server: 87.86.210.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇷🇸 RS 02 - Wcliam
+  type: vmess
   server: 87.86.210.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,7 +26,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.86.210.8
-- name: 🇷🇸 RS 02 - Wcliam
+- name: 🇷🇸 RS 03 - Wcliam
+  type: vmess
+  server: 87.86.210.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇷🇸 RS 04 - Wcliam
   type: vmess
   server: 87.86.210.15
   port: 11371
@@ -25,11 +47,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇷🇸 RS 03 - Wcliam
+  servername: ''
+- name: 🇷🇸 RS 05 - Wcliam
   type: vmess
-  server: 87.86.210.17
-  port: 1270
+  server: 87.86.210.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -45,6 +67,8 @@ proxy-groups:
   - 🇷🇸 RS 01 - Wcliam
   - 🇷🇸 RS 02 - Wcliam
   - 🇷🇸 RS 03 - Wcliam
+  - 🇷🇸 RS 04 - Wcliam
+  - 🇷🇸 RS 05 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +77,7 @@ proxy-groups:
   - 🇷🇸 RS 01 - Wcliam
   - 🇷🇸 RS 02 - Wcliam
   - 🇷🇸 RS 03 - Wcliam
+  - 🇷🇸 RS 04 - Wcliam
+  - 🇷🇸 RS 05 - Wcliam
 rules:
 - MATCH,PROXIES
