@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 03 - Wcliam
   type: vmess
   server: 155.117.215.17
@@ -39,8 +39,8 @@ proxies:
   servername: 155.117.215.17
 - name: 🇧🇩 BD 04 - Wcliam
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -50,8 +50,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇧🇩 BD 05 - Wcliam
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -61,8 +61,8 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 06 - Wcliam
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -72,7 +72,7 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 07 - Wcliam
   type: vmess
-  server: 155.117.215.17
+  server: 155.117.215.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -80,22 +80,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇧🇩 BD 08 - Wcliam
   type: vmess
-  server: 155.117.215.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇩 BD 09 - Wcliam
-  type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -116,7 +105,6 @@ proxy-groups:
   - 🇧🇩 BD 06 - Wcliam
   - 🇧🇩 BD 07 - Wcliam
   - 🇧🇩 BD 08 - Wcliam
-  - 🇧🇩 BD 09 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -130,6 +118,5 @@ proxy-groups:
   - 🇧🇩 BD 06 - Wcliam
   - 🇧🇩 BD 07 - Wcliam
   - 🇧🇩 BD 08 - Wcliam
-  - 🇧🇩 BD 09 - Wcliam
 rules:
 - MATCH,PROXIES
