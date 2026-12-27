@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - Wcliam
   type: vmess
-  server: 84.20.4.84
+  server: 178.95.224.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 178.95.224.8
 - name: 🇵🇱 PL 02 - Wcliam
   type: ss
   server: 178.95.224.9
@@ -31,7 +31,7 @@ proxies:
   udp: true
 - name: 🇵🇱 PL 04 - Wcliam
   type: vmess
-  server: 178.95.224.15
+  server: 178.95.224.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,7 +39,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.95.224.15
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
