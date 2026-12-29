@@ -5,16 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - Wcliam
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 91.146.124.8
+  servername: arubcheck2.footballfantasyforum.com
 - name: 🇨🇿 CZ 02 - Wcliam
   type: vless
   server: arubcheck2.footballfantasyforum.com
@@ -25,6 +23,44 @@ proxies:
   skip-cert-verify: true
   servername: arubcheck2.footballfantasyforum.com
 - name: 🇨🇿 CZ 03 - Wcliam
+  type: vless
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: arubcheck2.footballfantasyforum.com
+- name: 🇨🇿 CZ 04 - Wcliam
+  type: vless
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: arubcheck2.footballfantasyforum.com
+- name: 🇨🇿 CZ 05 - Wcliam
+  type: vless
+  server: 81.2.237.88
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: arubcheck2.footballfantasyforum.com
+- name: 🇨🇿 CZ 06 - Wcliam
+  type: vmess
+  server: 91.146.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 91.146.124.8
+- name: 🇨🇿 CZ 07 - Wcliam
   type: ss
   server: 152.233.16.130
   port: 19999
@@ -39,6 +75,10 @@ proxy-groups:
   - 🇨🇿 CZ 01 - Wcliam
   - 🇨🇿 CZ 02 - Wcliam
   - 🇨🇿 CZ 03 - Wcliam
+  - 🇨🇿 CZ 04 - Wcliam
+  - 🇨🇿 CZ 05 - Wcliam
+  - 🇨🇿 CZ 06 - Wcliam
+  - 🇨🇿 CZ 07 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -47,5 +87,9 @@ proxy-groups:
   - 🇨🇿 CZ 01 - Wcliam
   - 🇨🇿 CZ 02 - Wcliam
   - 🇨🇿 CZ 03 - Wcliam
+  - 🇨🇿 CZ 04 - Wcliam
+  - 🇨🇿 CZ 05 - Wcliam
+  - 🇨🇿 CZ 06 - Wcliam
+  - 🇨🇿 CZ 07 - Wcliam
 rules:
 - MATCH,PROXIES
