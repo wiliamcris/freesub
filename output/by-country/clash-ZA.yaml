@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - Wcliam
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: 🇿🇦 ZA 02 - Wcliam
   type: vmess
   server: 217.217.207.17
   port: 1270
@@ -15,7 +22,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇿🇦 ZA 02 - Wcliam
+- name: 🇿🇦 ZA 03 - Wcliam
+  type: ss
+  server: 4.221.64.204
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: hUkuHKtNk4EGWFfU
+  udp: true
+- name: 🇿🇦 ZA 04 - Wcliam
+  type: vmess
+  server: 217.217.207.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇿🇦 ZA 05 - Wcliam
   type: vmess
   server: 217.217.207.8
   port: 1270
@@ -26,57 +51,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 217.217.207.8
-- name: 🇿🇦 ZA 03 - Wcliam
-  type: vmess
-  server: 217.217.207.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.217.207.17
-- name: 🇿🇦 ZA 04 - Wcliam
-  type: vmess
-  server: 217.217.207.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇿🇦 ZA 05 - Wcliam
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: 🇿🇦 ZA 06 - Wcliam
-  type: vmess
-  server: 217.217.207.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.217.207.15
-- name: 🇿🇦 ZA 07 - Wcliam
-  type: vmess
-  server: 217.217.207.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -87,8 +61,6 @@ proxy-groups:
   - 🇿🇦 ZA 03 - Wcliam
   - 🇿🇦 ZA 04 - Wcliam
   - 🇿🇦 ZA 05 - Wcliam
-  - 🇿🇦 ZA 06 - Wcliam
-  - 🇿🇦 ZA 07 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -99,7 +71,5 @@ proxy-groups:
   - 🇿🇦 ZA 03 - Wcliam
   - 🇿🇦 ZA 04 - Wcliam
   - 🇿🇦 ZA 05 - Wcliam
-  - 🇿🇦 ZA 06 - Wcliam
-  - 🇿🇦 ZA 07 - Wcliam
 rules:
 - MATCH,PROXIES
