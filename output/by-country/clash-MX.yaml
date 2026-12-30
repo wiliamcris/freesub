@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - Wcliam
   type: vmess
-  server: 151.242.20.17
-  port: 1270
+  server: 151.242.20.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,15 +39,15 @@ proxies:
   servername: None
 - name: 🇲🇽 MX 04 - Wcliam
   type: vmess
-  server: 151.242.20.33
-  port: 11371
+  server: 151.242.20.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.33
+  servername: None
 - name: 🇲🇽 MX 05 - Wcliam
   type: vmess
   server: 151.242.20.8
@@ -61,15 +61,15 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇲🇽 MX 06 - Wcliam
   type: vmess
-  server: 151.242.20.35
-  port: 1270
+  server: 151.242.20.33
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 151.242.20.33
 - name: 🇲🇽 MX 07 - Wcliam
   type: ss
   server: 151.242.20.9
@@ -79,8 +79,8 @@ proxies:
   udp: true
 - name: 🇲🇽 MX 08 - Wcliam
   type: vmess
-  server: 151.242.20.6
-  port: 11371
+  server: 151.242.20.35
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto

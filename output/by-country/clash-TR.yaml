@@ -28,26 +28,6 @@ proxies:
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 03 - Wcliam
   type: vmess
-  server: 185.255.94.206
-  port: 64208
-  uuid: 73b02ddf-75c5-4692-86b0-3255375bd938
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 04 - Wcliam
-  type: vmess
-  server: 185.255.94.206
-  port: 64208
-  uuid: 73b02ddf-75c5-4692-86b0-3255375bd938
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 05 - Wcliam
-  type: vmess
   server: 144.225.242.98
   port: 38199
   uuid: bb8ace6a-a3ed-4f85-b507-147476c312e0
@@ -56,7 +36,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 06 - Wcliam
+- name: 🇹🇷 土耳其 (Turkey) 04 - Wcliam
   type: vmess
   server: 144.225.242.98
   port: 38199
@@ -75,8 +55,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - Wcliam
   - 🇹🇷 土耳其 (Turkey) 03 - Wcliam
   - 🇹🇷 土耳其 (Turkey) 04 - Wcliam
-  - 🇹🇷 土耳其 (Turkey) 05 - Wcliam
-  - 🇹🇷 土耳其 (Turkey) 06 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -86,7 +64,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - Wcliam
   - 🇹🇷 土耳其 (Turkey) 03 - Wcliam
   - 🇹🇷 土耳其 (Turkey) 04 - Wcliam
-  - 🇹🇷 土耳其 (Turkey) 05 - Wcliam
-  - 🇹🇷 土耳其 (Turkey) 06 - Wcliam
 rules:
 - MATCH,PROXIES
