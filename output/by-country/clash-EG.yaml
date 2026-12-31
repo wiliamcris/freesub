@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 87.83.235.17
 - name: 🇪🇬 EG 02 - Wcliam
   type: vmess
   server: 87.83.235.17
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇪🇬 EG 03 - Wcliam
   type: vmess
   server: 87.83.235.15
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.83.235.17
+  servername: ''
 - name: 🇪🇬 EG 06 - Wcliam
   type: ss
   server: 87.83.235.9
