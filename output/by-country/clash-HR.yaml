@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇭🇷 HR 01 - Wcliam
   type: vmess
-  server: 82.47.142.17
-  port: 1270
+  server: 82.47.142.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 82.47.142.6
 - name: 🇭🇷 HR 02 - Wcliam
   type: vmess
   server: 82.47.142.17
@@ -25,10 +25,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇭🇷 HR 03 - Wcliam
   type: vmess
-  server: 82.47.142.8
+  server: 82.47.142.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,11 +36,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.47.142.17
 - name: 🇭🇷 HR 04 - Wcliam
   type: vmess
-  server: 82.47.142.6
-  port: 11371
+  server: 82.47.142.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -57,15 +57,15 @@ proxies:
   udp: true
 - name: 🇭🇷 HR 06 - Wcliam
   type: vmess
-  server: 82.47.142.6
-  port: 11371
+  server: 82.47.142.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.142.6
+  servername: ''
 - name: 🇭🇷 HR 07 - Wcliam
   type: vmess
   server: 82.47.142.6
@@ -76,7 +76,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
+- name: 🇭🇷 HR 08 - Wcliam
+  type: vmess
+  server: 82.47.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -89,6 +100,7 @@ proxy-groups:
   - 🇭🇷 HR 05 - Wcliam
   - 🇭🇷 HR 06 - Wcliam
   - 🇭🇷 HR 07 - Wcliam
+  - 🇭🇷 HR 08 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -101,5 +113,6 @@ proxy-groups:
   - 🇭🇷 HR 05 - Wcliam
   - 🇭🇷 HR 06 - Wcliam
   - 🇭🇷 HR 07 - Wcliam
+  - 🇭🇷 HR 08 - Wcliam
 rules:
 - MATCH,PROXIES
