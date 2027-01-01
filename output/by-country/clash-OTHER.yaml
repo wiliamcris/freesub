@@ -20,7 +20,7 @@ proxies:
       Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 02 - Wcliam
   type: vmess
-  server: 172.64.155.209
+  server: 104.25.157.90
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -36,37 +36,21 @@ proxies:
       Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 03 - Wcliam
   type: vless
-  server: 104.21.46.87
+  server: 104.21.70.21
   port: 443
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lunex.zonexbest.xyz
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /Lunex
+    path: tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
     headers:
-      Host: lunex.zonexbest.xyz
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 04 - Wcliam
-  type: vmess
-  server: 104.18.32.47
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 05 - Wcliam
   type: vless
-  server: 188.114.99.137
+  server: 188.114.97.6
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
@@ -78,37 +62,7 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 06 - Wcliam
-  type: vmess
-  server: 104.17.134.117
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 07 - Wcliam
-  type: vless
-  server: 104.16.230.132
-  port: 443
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: lay-prairie-corporation-lines.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /AXiiovrXQp
-    headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
-- name: 🌐 其他地区 (Other) 08 - Wcliam
+- name: 🌐 其他地区 (Other) 05 - Wcliam
   type: vmess
   server: 172.64.155.209
   port: 8443
@@ -134,9 +88,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - Wcliam
   - 🌐 其他地区 (Other) 04 - Wcliam
   - 🌐 其他地区 (Other) 05 - Wcliam
-  - 🌐 其他地区 (Other) 06 - Wcliam
-  - 🌐 其他地区 (Other) 07 - Wcliam
-  - 🌐 其他地区 (Other) 08 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -147,8 +98,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 03 - Wcliam
   - 🌐 其他地区 (Other) 04 - Wcliam
   - 🌐 其他地区 (Other) 05 - Wcliam
-  - 🌐 其他地区 (Other) 06 - Wcliam
-  - 🌐 其他地区 (Other) 07 - Wcliam
-  - 🌐 其他地区 (Other) 08 - Wcliam
 rules:
 - MATCH,PROXIES
