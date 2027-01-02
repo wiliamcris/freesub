@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 EE 01 - Wcliam
+  type: ss
+  server: 158.173.197.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇪 EE 02 - Wcliam
   type: vless
   server: 141.0.187.228
   port: 2083
@@ -18,7 +25,21 @@ proxies:
     path: /vless-ws
     headers:
       Host: 141.0.187.228
-- name: 🇪🇪 EE 02 - Wcliam
+- name: 🇪🇪 EE 03 - Wcliam
+  type: vless
+  server: 141.0.187.228
+  port: 2083
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 141.0.187.228
+- name: 🇪🇪 EE 04 - Wcliam
   type: vmess
   server: 158.173.197.6
   port: 11371
@@ -29,7 +50,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 158.173.197.6
-- name: 🇪🇪 EE 03 - Wcliam
+- name: 🇪🇪 EE 05 - Wcliam
   type: vmess
   server: 158.173.197.6
   port: 11371
@@ -40,13 +61,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇪🇪 EE 04 - Wcliam
-  type: ss
-  server: 158.173.197.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇪 EE 06 - Wcliam
+  type: vless
+  server: 141.0.187.228
+  port: 2083
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 141.0.187.228
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,6 +84,8 @@ proxy-groups:
   - 🇪🇪 EE 02 - Wcliam
   - 🇪🇪 EE 03 - Wcliam
   - 🇪🇪 EE 04 - Wcliam
+  - 🇪🇪 EE 05 - Wcliam
+  - 🇪🇪 EE 06 - Wcliam
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -65,5 +95,7 @@ proxy-groups:
   - 🇪🇪 EE 02 - Wcliam
   - 🇪🇪 EE 03 - Wcliam
   - 🇪🇪 EE 04 - Wcliam
+  - 🇪🇪 EE 05 - Wcliam
+  - 🇪🇪 EE 06 - Wcliam
 rules:
 - MATCH,PROXIES
